@@ -79,5 +79,3 @@ Finance_News/
 ├── .gitignore
 └── README.md
 ```
-
----
