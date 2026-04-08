@@ -1,0 +1,8 @@
+streamlit
+feedparser
+newspaper3k
+transformers
+torch
+torchvision
+torchaudio
+mcp
